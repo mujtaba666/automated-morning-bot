@@ -2,6 +2,7 @@
 
 A Python automation project that fetches a daily motivational quote from the ZenQuotes API and sends it automatically via Gmail SMTP.
 
+
 ## Features
 
 * Email automation using Python
