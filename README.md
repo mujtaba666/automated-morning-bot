@@ -43,7 +43,6 @@ python bot.py
 ## Future Improvements
 
 * Multiple recipients
-* HTML email templates
 * Daily weather reports
 * Task scheduling
 * Logging system
